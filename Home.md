@@ -14,4 +14,4 @@ As we focus on data relations but not rendering details all our components may b
 - [simple data components](simple-data-component) to work with primitive values or objects
 - [collection data components](collection-data-component) to work with collection of values
 - [containers](container-component) to aggregate other controls
-- forms to aggregate all controls in one logical container
+- [forms](form-component) to aggregate all controls in one logical container
