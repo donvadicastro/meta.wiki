@@ -7,7 +7,7 @@ Components also should allow describe handlers to control events, e.g. click on 
 ### Component Action example:
 ```javascript
 {
-  ... component metadata...
-  action: {name: 'save'},
+  ...metadata...
+  action: {name: 'save'}
 }
 ```
