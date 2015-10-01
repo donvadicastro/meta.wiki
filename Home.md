@@ -16,6 +16,10 @@ As we focus on data relations but not rendering details all our components may b
 - [containers](container-component) to aggregate other controls
 - [forms](form-component) to aggregate all controls in one logical container
 
+All components which works with data should support next features:
+- declare base validation rules and allow to extend validation logic using [Validation engine](component-validation-engine)
+- declare [filtration rules](component-filtration-extension) 
+
 ### Component engines
 Different engines are using together to create user-friendly controls and apply user-specific behaviors to this controls. Also using engines as additional services (or microservices) allow reuse dependency injection practices to attach specific engines per specific user needs.
 
