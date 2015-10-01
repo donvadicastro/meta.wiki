@@ -21,6 +21,7 @@ Different engines are using together to create user-friendly controls and apply 
 
 System should support at least next set of engines:
 - [Component UI engine](component-ui-engine)
+- [Component Validation engine](component-validation-engine)
 - Component Action engine
 - Component Dynamic engine
 - Component Workflow engine
