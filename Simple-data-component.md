@@ -4,10 +4,20 @@ Simple data component allow to work with primitive values like bool, string, num
 - type - data type (string, number, bool, object)
 - renderer - control to be used to draw this component. It is optional parameter. When renderer is not specified - component would be created in memory
 
-### Simple data component declaration example
+### Component declaration example
+
+simple text component
 ```javascript
 {
   binding: 'country.name',
   ui: { label: 'Contry name' }
 }
 ```
+
+simple number component
+```javascript
+{
+  binding: 'address.num',
+  type: 'number',
+  ui: { label: 'Address number' }
+}
