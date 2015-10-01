@@ -7,3 +7,11 @@ Meta - is a way to describe form tree abstractively without any implementation o
 - we want have abstract form declaration and have freedom to select form renderers that may use its owm form generation engine, e.g. ExtJS, Polymer, React.
 - we want to live is REST word so JSON/XML data formats is more preffered to our needs
 - we do not want limitation is using just HTML markup on our devices
+
+### Component groups
+As we focus on data relations but not rendering details all our components may be divided into groups:
+
+- simple data components to work with primitive values or objects
+- collection data components to work with collection of values
+- containers to aggregate other controls
+- forms to aggregate all controls in one logical container
