@@ -9,7 +9,6 @@ Component Validation engine is used to apply all user specific validation logic 
 ```javascript
 {
   binding: 'country.name',
-  ui: { label: 'Contry name' },
   validation: { required: true }
 }
 ```
