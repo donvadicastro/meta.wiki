@@ -15,10 +15,3 @@ Example of component declaration:
 ```
 
 where "label" ui property can be used to create common form control with label to describe input beyond purpose.
-
-### Component Validation properties
-Data bounded components should pass validation check before action executing to ensure data validity. Field validation can be described using validation attributes:
-- required
-- min
-- max
-- custom validator
