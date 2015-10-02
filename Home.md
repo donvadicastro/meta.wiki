@@ -27,7 +27,7 @@ System should support at least next set of engines:
 - [Component UI engine](component-ui-engine)
 - [Component Validation engine](component-validation-engine)
 - [Component Action engine](component-action-engine)
-- Component Dynamic engine
+- [Component Dynamic engine](component-dynamic-engine)
 - [Component Workflow engine](component-workflow-engine)
 - Component Behavior engine
 
