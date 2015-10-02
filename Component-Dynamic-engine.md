@@ -37,7 +37,6 @@ when:
   - contains - contains(a, b);
   - lt - lessThen(a, b);
   - gt - greaterThen(a, b);
-  Also each of this function should support unary negation functionality by adding '!' symbol as first position: '!eq', '!contains'
 - *val* - value to compare with. This can be as static value as well as the path to data inside data model tree to get data from. In this case *val* string should start with '@' symbol. 
 
 Dynamic rule which point to data model values:
@@ -54,3 +53,5 @@ Dynamic rule which point to data model values:
   }
 }
 ```
+
+Also each of existing or new functions should support unary negation functionality by adding '!' symbol as first position: '!eq', '!contains'. This should be supported by system by converting calculation result using 'NOT' bool operand.
