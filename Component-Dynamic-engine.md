@@ -34,13 +34,10 @@ when:
 - *binding* - the path to data in data model tree to get data from
 - *fn* - comparison function. Form engine should add support for next functions:
   - eg - equal(a, b);
-  - !eq - notEqual(a, b);
   - contains - contains(a, b);
-  - !contains - notContains(a, b);
   - lt - lessThen(a, b);
-  - !lt - notLessThen(a, b);
   - gt - greaterThen(a, b);
-  - !gt - notGreaterThen(a, b);
+  Also each of this function should support unary negation functionality by adding '!' symbol as first position: '!eq', '!contains'
 - *val* - value to compare with. This can be as static value as well as the path to data inside data model tree to get data from. In this case *val* string should start with '@' symbol. 
 
 Dynamic rule which point to data model values:
