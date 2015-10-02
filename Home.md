@@ -29,5 +29,6 @@ System should support at least next set of engines:
 - [Component Action engine](component-action-engine)
 - Component Dynamic engine
 - Component Workflow engine
+- Component Behavior engine
 
 System should support engine overriding, configuration or run-time engine instantiation to allow powerful customization. 
