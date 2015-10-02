@@ -11,10 +11,10 @@ single filter declaration allow to filter dictionary based component by name and
 ```javascript
 {
   binding: 'cities',
-  filters: {
+  filters: [{
     by: 'name',
     comparator: 'contains',
     val: 'york'
-  }
+  }]
 }
 ```
