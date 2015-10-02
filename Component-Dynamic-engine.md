@@ -32,5 +32,28 @@ when:
 
 **when** property describes conditions which should meets to start dynamic rule to re-execute. Each condition can have next properties:
 - *binding* - the path to data in data model tree to get data from
-- *fn* - comparison function
+- *fn* - comparison function. Form engine should add support for next functions:
+-- eg - equal(a, b);
+-- !eq - notEqual(a, b);
+-- contains - contains(a, b);
+-- !contains - notContains(a, b);
+-- lt - lessThen(a, b);
+-- !lt - notLessThen(a, b);
+-- gt - greaterThen(a, b);
+-- !gt - notGreaterThen(a, b);
 - *val* - value to compare with. This can be as static value as well as the path to data inside data model tree to get data from. In this case *val* string should start with '@' symbol. 
+
+Dynamic rule which point to data model values:
+```javascript
+{
+  dynamic: {
+    prop: 'ui.label',
+    val: '@path.to.data',
+    when: [{
+      binding: 'someBinding',
+      fn: 'comparator',
+      val: '@path.to.data'
+    }]
+  }
+}
+```
