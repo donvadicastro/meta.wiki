@@ -55,3 +55,10 @@ Dynamic rule which point to data model values:
 ```
 
 Also each of existing or new functions should support unary negation functionality by adding '!' symbol as first position: '!eq', '!contains'. This should be supported by system by converting calculation result using 'NOT' bool operand.
+
+The main purpose of supporting dynamic engine as independent module:
+- allow to add or override existing functions
+- allow to add or override existing operator implementation, e.g. adding "xor" operand support
+- extend 'binding' property to support deep-list pointers, e.g. to special list item with row counter support
+- add supports for new values in 'prop' property or change assignment strategy for existence
+- add support for tree-based 'when' declaration 
