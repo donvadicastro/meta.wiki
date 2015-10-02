@@ -19,9 +19,8 @@ single filter declaration allow to filter dictionary based component by name and
 }
 ```
 
-When dynamic value need to be used for filter - path to data in data model tree can be used. In this case value string should be started with '@' symbol.
-
 ### Dynamic filter example:
+When dynamic value need to be used for filter - path to data in data model tree can be used. In this case value string should be started with '@' symbol.
 ```javascript
 {
   binding: 'cities',
