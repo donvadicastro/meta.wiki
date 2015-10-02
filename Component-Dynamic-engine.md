@@ -1,0 +1,31 @@
+Dynamic engine allows to add form interactive capabilities, change component states based on workflow state and data model state.
+
+Each component should have support to apply dynamic rule and change its state according to rule details when some appropriate event happens, like data value was applied to another component or document was moved through workflow process.
+
+Dynamic support should be included into form engine and can be extended or overridden through dynamic engine.
+Component dynamic behavior description should be included into **dynamic** property in the component configuration root.
+
+Component dynamic rule consist of two main parts:
+- describe the state changes for this component
+- describe conditions when state above should change
+
+Simple dynamic rule example:
+```javascript
+{
+  dynamic: {
+    prop: 'ui.label',
+    val: 'new label',
+    operator: 'and',
+    when: [{
+      binding: 'someBinding',
+      fn: 'comparator',
+      val: 'valueToCompare'
+    }]
+  }
+}
+```
+
+when:
+- *prop* - name of property including path to this property which should be changed when rule starts to execute
+- *val* - value to be assigned to property when rule completes. This can be as a new value as well as the path to data inside data model tree to get data before assigning. In this case *val* string should start with '@' symbol.
+- *operator* - bool operator to be applied as the concatenation rule for when statements. Should support at least 'or' and 'and' value and should have 'and' as a default value.
