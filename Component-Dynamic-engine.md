@@ -29,3 +29,8 @@ when:
 - *prop* - name of property including path to this property which should be changed when rule starts to execute
 - *val* - value to be assigned to property when rule completes. This can be as a new value as well as the path to data inside data model tree to get data before assigning. In this case *val* string should start with '@' symbol.
 - *operator* - bool operator to be applied as the concatenation rule for when statements. Should support at least 'or' and 'and' value and should have 'and' as a default value.
+
+**when** property describes conditions which should meets to start dynamic rule to re-execute. Each condition can have next properties:
+- *binding* - the path to data in data model tree to get data from
+- *fn* - comparison function
+- *val* - value to compare with. This can be as static value as well as the path to data inside data model tree to get data from. In this case *val* string should start with '@' symbol. 
