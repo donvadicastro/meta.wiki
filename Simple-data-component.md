@@ -3,6 +3,7 @@ Simple data component allow to work with primitive values like bool, string, num
 - binding - path to data in data tree to organize two-directional data binding to work with this value
 - type - data type (string, number, bool, object)
 - renderer - control to be used to draw this component. It is optional parameter. When renderer is not specified - component would be created in memory
+- value - predefined component value
 
 ### Component declaration example
 
@@ -21,3 +22,13 @@ simple number component
   type: 'number',
   ui: { label: 'Address number' }
 }
+```
+
+component with predefined value
+```javascript
+{
+  binding: 'address.num',
+  value: 12,
+  ui: { label: 'Address number' }
+}
+```
