@@ -13,6 +13,6 @@ simple dictionary component
 {
   binding: 'country',
   dictionary: 'countries',
-  ui: { label: 'Contry' }
+  ui: { label: 'Country' }
 }
 ```
