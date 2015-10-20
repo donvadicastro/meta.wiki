@@ -5,4 +5,14 @@ Dictionaries can be of two types:
 - server dictionaries - should be loaded from server each time component requests data
 
 This type of component is inherited from data component and inherit its set of propeties. Dictionary component also have its own properties:
-- dictionary - dictionary name to get data from. 
+- dictionary - dictionary name to get data from
+
+### Component declaration example
+simple dictionary component
+```javascript
+{
+  binding: 'country',
+  dictionary: 'countries',
+  ui: { label: 'Contry' }
+}
+```
