@@ -18,3 +18,16 @@ simple dictionary component
   ui: { label: 'Country' }
 }
 ```
+
+dictionary component with filters
+```javascript
+{
+  binding: 'city',
+  dictionary: 'cities',
+  filters: [{
+    by: 'name',
+    comparator: 'contains',
+    val: 'york'
+  }]
+}
+```
