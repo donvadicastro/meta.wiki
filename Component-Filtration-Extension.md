@@ -27,7 +27,7 @@ When dynamic value need to be used for filter - path to data in data model tree 
   filters: [{
     by: 'name',
     comparator: 'eq',
-    val: 'path.to.data'
+    val: '@path.to.data'
   }]
 }
 ```
