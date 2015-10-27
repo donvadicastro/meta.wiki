@@ -1,4 +1,4 @@
-Dictionary based components should support filtration and filtration process should be described declarative. All filtration logic should be placed inside "filters" property on root level in component description. This should be or single filtration rule, or set of filtration rules connected with AND bool operand, or tree of rules with binary operator in the root to describe how filters should joins.
+Dictionary based components should support filtration and filtration process should be described declarative. All filtration logic should be placed inside "filters" property on root level in component description. This should be or single filtration rule, or set of filtration rules connected with OR bool operand, or tree of rules with binary operator in the root to describe how filters should joins.
 
 ### Filtration properties:
 - operator - bool operator to connect several filters
