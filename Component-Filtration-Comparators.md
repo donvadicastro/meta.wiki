@@ -15,4 +15,4 @@ Checks val1 is greater than val2
 ### empty(val1): bool
 Check val1 is empty
 
-Also we can revert comparision result by using "!" symbol at the start of comparator declaration: "!eq"
+Also we can revert comparision result by using "!" symbol at the start of comparator declaration: "!eq", "!contains"
