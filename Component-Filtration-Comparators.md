@@ -4,7 +4,7 @@ Compatators is the boolean fuctions which returns comparision result.
 Compare two input parameters and returns true if they are equal.
 ```javascript
 eq(1, 1): true
-eq(true, 'true'): false
+eq(true, 'true'): true
 eq('test', 'test'): true
 eq('test', '  test'): false
 ```
