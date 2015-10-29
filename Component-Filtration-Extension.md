@@ -3,7 +3,7 @@ Dictionary based components should support filtration and filtration process sho
 ### Filtration properties:
 - operator - bool operator to connect several filters
 - by - the field to be used to check with
-- comparator - comparison function to be used to compare values. Out-of-the-box system should support this comparators: [eq, contains, less, greater, empty](component-filtration-comparators)
+- comparator - comparison function to be used to compare values. Out-of-the-box system should support this comparators: [eq, contains, less, greater, empty](component-filtration-comparators) and all negetaions to this operators: !eq, !contains, !less, !greater, !empty
 - val - value to be used as second comparator operand. This can be static value or refernce to data in data model to check with
 
 ### Filtration examples:
