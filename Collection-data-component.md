@@ -4,7 +4,6 @@ Collection data components allow to work with list of values and should supports
 - filters - list of filter criterias to filtrate data scope and works with subset only. This allows to create many list components which works with same data, but have its own scope
 
 ### Component declaration example
-
 ```javascript
 {
   binding: 'countries',
@@ -13,6 +12,27 @@ Collection data components allow to work with list of values and should supports
     by: 'name',
     comparator: 'contains',
     val: 'york'
+  }]
+}
+```
+
+### Component structure
+Collection component can be represented as regular table or repeater with support editing entire content so should support declaring this features.
+
+First of all collection component should support defining its table representation as list of columns for table or single column for repeater. Single column should be described as regular component declaration based on data type this column is applied too.
+
+This column declaration can be used also to create editor component for creating new or editing existence collection items.
+
+### Component columns declaration example
+```javascript
+{
+  binding: 'countries',
+  ui: { label: 'Countries' },
+  items: [{
+    binding: 'name'
+  }, {
+    binding: 'isActive',
+    type: 'bool'
   }]
 }
 ```
