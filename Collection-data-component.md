@@ -28,11 +28,10 @@ This column declaration can be used also to create editor component for creating
 {
   binding: 'countries',
   ui: { label: 'Countries' },
-  items: [{
-    binding: 'name'
-  }, {
-    binding: 'isActive',
-    type: 'bool'
-  }]
+  items: [
+    { binding: 'name' }, 
+    { binding: 'isActive', type: 'bool' }
+  ]
 }
 ```
+This declaration describes table component with 2 column and editor to edit or create data.
