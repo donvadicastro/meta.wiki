@@ -5,4 +5,15 @@ As many child components have dynamic nature (can communicate with internal or e
 * use REST call to populate the collection
 * ask dependent library for data for a specific component
 
-The default behavior is to use REST calls with using dictionary name as a pre-configured path to access data.
+The default behavior is to use REST calls with using dictionary name as a pre-configured path to access data when the requested content is not found in the form inside bounded static dictionaries:
+
+```
+{
+  name: 'formWithStaticDictionaries', 
+  items: [...], 
+  dictionaries: {
+    dic1: [{id:1, name: 'a'},{id:2, name: 'b'},{id:3, name: 'c'}],
+    dic2: [{id:1, name: 'd'},{id:2, name: 'e'},{id:3, name: 'f'}]
+  }
+}
+``` 
