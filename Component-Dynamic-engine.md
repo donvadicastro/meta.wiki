@@ -54,6 +54,8 @@ Dynamic rule which point to data model values:
 }
 ```
 
+To make data processing more powerful - extra data conversions can be configured once the condition meets requirements and value will be stored in the specified property. To configure extra data process function - `val` property can support link to action, e.g. `val: @calculateMean(path.to.data)`. 
+
 Also each of existing or new functions should support unary negation functionality by adding '!' symbol as first position: '!eq', '!contains'. This should be supported by system by converting calculation result using 'NOT' bool operand.
 
 The main purpose of supporting dynamic engine as independent module:
