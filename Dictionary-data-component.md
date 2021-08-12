@@ -4,10 +4,10 @@ Dictionaries can be of two types:
 - local dictionaries - comes with form declaration and cached locally
 - server dictionaries - should be loaded from server each time component requests data
 
-This type of component is inherited from the data component and inherits its base set of propeties. Dictionary component also have its own properties:
-- dictionary - dictionary name to get data from root `form` related static dictionaries, or can point to the remote data source (element will request it with GET HTTP call).
+This type of component is inherited from the data component and inherits its base set of properties. Dictionary component also has its own properties:
+- `dictionary` - dictionary name to get data from root `form` related static dictionaries, or can point to the remote data source (element will request it with HTTP GET call during initialization phase).
 
-Dictionary-based components also supports declaring filters through metadata and can own only set of dictionary data based on filtering criteria. More information about filtering can be found here: [component filtration extension](Component-Filtration-Extension)
+Dictionary-based components also support declaring filters through metadata and can own only a set of dictionary data based on filtering criteria. More information about filtering can be found here: [component filtration extension](Component-Filtration-Extension)
 
 ### Component declaration example
 simple dictionary component
